@@ -3516,6 +3516,28 @@
       });
     });
 
+    /* ---------- 开页预设：自动去最新一日所在专区（2026-12-01） ----------
+       预设写死 hot 区，嗰区最新卡停喺 2026-11-26，入页会误以为个站无更新；
+       改为用 byDate 揾全站最新日期，开页跳去嗰日卡最多既专区，停喺嗰区
+       homeIdx（嗰日第一则）。只系开页做一次，之后手动切换／碌牌／日期
+       跳转行为完全不变。 */
+    (function () {
+      var latestDate = null;
+      Object.keys(byDate).forEach(function (d) { if (latestDate === null || d > latestDate) latestDate = d; });
+      if (!latestDate) return;
+      var counts = {};
+      byDate[latestDate].forEach(function (h) { counts[h.zoneId] = (counts[h.zoneId] || 0) + 1; });
+      var bestZone = null, bestCount = -1;
+      Object.keys(counts).forEach(function (z) { if (counts[z] > bestCount) { bestCount = counts[z]; bestZone = z; } });
+      if (!bestZone) return;
+      var activeEl = document.querySelector('.zone.active');
+      if (activeEl && activeEl.id === 'zone-' + bestZone) return;
+      activateZone(bestZone, false);
+      document.querySelectorAll('.dcard.nudge').forEach(function (c) { c.classList.remove('nudge'); });
+      var topCard = document.querySelector('#zone-' + bestZone + ' .dcard.top');
+      if (topCard) topCard.classList.add('nudge');
+    })();
+
     function jumpToDate(d, label) {
       var hits = byDate[d];
       if (!hits || !hits.length) {
