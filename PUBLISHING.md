@@ -40,7 +40,7 @@
 新卡加喺所属专区 `.deck` 的**第一张**位置，并写 `data-date="YYYY-MM-DD"`：
 
 ```html
-<article class="dcard" data-cls="a" data-date="YYYY-MM-DD">
+<article class="dcard" data-cls="a" data-date="YYYY-MM-DD" data-exp="YYYY-MM-DD" data-score="NN">
   <div class="card-scroll">
   <div class="card-top">
     <span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
@@ -64,6 +64,21 @@
 类别标记：甲类·纯资讯用 `data-cls="a"`、cls 文字「📰 甲类 · 纯资讯 / Intel only」；
 乙类按内容二选一：「🔗 乙类 · 有得拎 / Claimable」（deals、earn、games）或
 「🔗 乙类 · 工具资源 / Tools & Resources」（tools）。
+
+## 机制层：data-exp / data-score（2026-12-01 起，hot 自动入选＋过期自动跌出）
+
+模板例子入面既 `data-exp` / `data-score` 唔系每张必填，按以下规则填：
+
+- **`data-exp="YYYY-MM-DD"`**：核验时确认到的**硬截止日**（官方页或卡面 facts 写明的日子）。
+  - 页面开页时，`data-exp` 早于今日（Asia/Hong_Kong）的卡会自动在视图移除（运行时处理，HTML 数据保留）。
+  - 限时卡但**无硬截止**（例如只写「以官方页为准」）：唔准估日子乱填；要先给一个**保守复核日**做 `data-exp`，先准入 hot 候选；复核日都定唔到就唔好填、唔入 hot。
+  - 长青卡（工具、资讯、永久免费层）唔使填。
+- **`data-score="NN"`**：抄核验记录的 **n8n 评分**（0–100 整数）。
+  - 无评分来源的渠道卡（例如 dumate 精选）留空，唔好自己作个分。
+- **hot 区（错过哭死）唔再人手拣卡**：页面运行时自动由全站（hot 以外）拣 `data-score` 最高、
+  且未过期（无 `data-exp` 或 `data-exp` ≥ 今日）的头 5 张，clone 入 hot 区沿用原编号；
+  同分先比 `data-date` 新旧、再比卡号大细。无合资格卡时 hot 区显示占位卡。
+  上架时唔好再手写 hot 副本；只要新卡带啱 `data-score`／`data-exp`，就会自动入选、过期自动跌出。
 
 ## 卡片文案长度标准（2026-11-28 定，配合页面标准高）
 
@@ -97,3 +112,5 @@
 6. [ ] 文案长度跟「卡片文案长度标准」：h2／hook／facts 行数／dd 字数唔超上限；超长已按次序删减，关键事实（费用／截止／门槛）齐全。
 7. [ ] 本地开站验证：`python3 -m http.server` 后逐区点入，计数正确；撳 🌐 切换中/英各一次，新卡两种语言都完整显示、无漏中文/漏英文；手机宽度（390px）无爆版、长卡可碌到底见 CTA。
 8. [ ] Commit 讯息讲明：上架编号、所属专区、一手来源。Push 后 curl 线上页确认新版生效。
+9. [ ] `data-exp`：有限时性质而且核实到硬截止的卡必填（格式 YYYY-MM-DD，与卡面「截止」fact 一致）；无硬截止的限时卡给保守复核日先准入 hot；长青卡留空。
+10. [ ] `data-score`：有 n8n 评分记录的卡抄返个分落去；无评分来源就留空。唔使再人手整 hot 副本——hot 区运行时按评分＋未过期自动入选头 5 张。
