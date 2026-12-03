@@ -45,7 +45,7 @@
   <div class="card-top">
     <span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
     <span class="cls"><span class="lz">📰 甲类 · 纯资讯</span><span class="le">📰 Intel only</span></span>
-    <span class="src">来源名 · YYYY-MM-DD</span>
+    <span class="src">来源名 · YYYY-MM-DD</span>（日期一律写**上架日**，同 `data-date` 一致，唔好写原文发表日——2026-12-04 曾有 41 张卡面日期同上架日唔符，碌落去日期跳动，已全数改正）
   </div>
   <div class="idx">N<b>o.</b>0XX</div>
   <h2><span class="lz">中文标题｜<span class="acc">重点词</span></span><span class="le">English Title｜<span class="acc">Key Term</span></span></h2>
