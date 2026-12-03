@@ -37,7 +37,7 @@
 
 ## 新卡模板
 
-新卡加喺所属专区 `.deck` 的**第一张**位置，并写 `data-date="YYYY-MM-DD"`：
+新卡加喺所属专区 `.deck` 的**第一张**位置，并写 `data-date="YYYY-MM-DD"`。**实体顺序即观看顺序（2026-12-04 定）**：`.deck` 内卡片必须维持新→旧（一批多张时按编号大→细写入第一张起的位置）；页面开页会再按同一规则重排一次作保险，但唔好依赖佢——手机折叠堆叠呈现只认实体顺序。
 
 ```html
 <article class="dcard" data-cls="a" data-date="YYYY-MM-DD" data-exp="YYYY-MM-DD" data-score="NN">
