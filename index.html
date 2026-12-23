@@ -398,7 +398,7 @@
         <span class="zen">AI Toolbox</span>
       </button>
       <button class="ztile" data-zone="ai" aria-pressed="false">
-        <span class="zcount"><span class="lz">304 则</span><span class="le">304 items</span></span>
+        <span class="zcount"><span class="lz">310 则</span><span class="le">310 items</span></span>
         <span class="zname"><span class="lz">🤖 AI 资讯</span><span class="le">🤖 AI News</span></span>
         <span class="zen">AI News</span>
       </button>
@@ -2390,11 +2390,119 @@
         <p class="zone-sub"><span class="lz">模型发布同行业新动向——纯资讯，睇完就算跟上。</span><span class="le">New models and industry moves — pure intel; read it and you are up to speed.</span></p>
       </div>
       <div class="deckbar">
-        <span class="counter"><span class="lz">第 </span><span class="le">Card </span><b class="cur">1</b><span class="lz"> 则 / 共 </span><span class="le"> of </span><span class="total">305</span><span class="lz"> 则</span></span>
+        <span class="counter"><span class="lz">第 </span><span class="le">Card </span><b class="cur">1</b><span class="lz"> 则 / 共 </span><span class="le"> of </span><span class="total">311</span><span class="lz"> 则</span></span>
         <span class="dots"></span>
       </div>
       <div class="deck">
         <!-- CARDS(ai): 新卡加喺第一张位置并写 data-date，占位卡之后可以抽走 -->
+<article class="dcard" data-cls="b" data-date="2026-12-24">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-24</span>
+</div>
+<div class="idx">N<b>o.</b>412</div>
+<h2><span class="lz">Windows 加速｜<span class="acc">fastsh</span>：常驻进程接管每次工具调用</span><span class="le">Windows Speedup｜<span class="acc">fastsh</span>: A Resident Process for Every Tool Call</span></h2>
+<p class="hook"><span class="lz">QwinkleTee/fastsh（2,809 ★）是 Windows 上的常驻命令执行器 + MCP server：把每次工具调用从「新开 PowerShell」改成发给常驻进程，并支持批量执行与网页蒸馏。</span><span class="le">QwinkleTee/fastsh (2,809 stars) is a resident command executor and MCP server for Windows: tool calls go to a long-lived process instead of spawning a fresh PowerShell each time, with batch execution and web distillation.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">README 给了 22 项基准对照（Antigravity 61.5s→28.7s、Claude Code 32.7s→19.6s）；run_batch 一次跑 10–15 条命令，减少 LLM 往返<small>2026-12-23 仍有提交，GitHub API 核实星数与日期，MIT</small></span><span class="le">README shows 22 benchmarks (Antigravity 61.5s→28.7s, Claude Code 32.7s→19.6s); run_batch fires 10–15 commands at once, cutting LLM round-trips<small>Still pushed Dec 23, 2026; stars and date verified via GitHub API, MIT</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 仅 Windows，Linux / macOS 无收益；内置命令集与系统 shell 有差异，脚本兼容性要先试，基准为作者自测<small>先在自己的脚本上验兼容性</small></span><span class="le">⚠️ Windows only — no benefit on Linux/macOS; the built-in command set differs from the system shell, so test script compatibility first; benchmarks are author-run<small>Verify compatibility on your own scripts first</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/QwinkleTee/fastsh" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/QwinkleTee/fastsh" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-24">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-24</span>
+</div>
+<div class="idx">N<b>o.</b>411</div>
+<h2><span class="lz">Agent 建模｜<span class="acc">bob</span>：1.16 MB 单文件 3D 引擎自带 MCP</span><span class="le">Agent Modelling｜<span class="acc">bob</span>: A 1.16 MB Single-File 3D Engine with MCP</span></h2>
+<p class="hook"><span class="lz">Bndrwe/bob（3,467 ★）是 1.16 MB 单文件的 3D 建模 / 打光 / 渲染引擎，专为 agent 设计：写短脚本、读回检查结果、自己改错，自带 MCP server。</span><span class="le">Bndrwe/bob (3,467 stars) is a 1.16 MB single-file 3D modelling, lighting and rendering engine built for agents: write short scripts, read back checks, fix its own mistakes — MCP server included.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">每个部件返回可读的几何校验（是否闭合、孔洞、体积），agent 能自查；产物可在 Blender 打开继续手改<small>2026-12-23 仍有提交，GitHub API 核实星数与日期，MIT</small></span><span class="le">Every part returns readable geometry checks (closed? holes? volume) so the agent can self-verify; output opens in Blender for manual tweaks<small>Still pushed Dec 23, 2026; stars and date verified via GitHub API, MIT</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 12-18 才建库，边界案例少；「平均比 Blender 快 192 倍」为作者自测基准，复杂场景别照搬数字<small>当新玩具试，别当生产渲染器</small></span><span class="le">⚠️ Repo created Dec 18 — few edge cases covered; the “192× faster than Blender” figure is the author’s own benchmark, don’t extrapolate to complex scenes<small>Try it as a new toy, not a production renderer</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/Bndrwe/bob" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/Bndrwe/bob" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-24">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-24</span>
+</div>
+<div class="idx">N<b>o.</b>410</div>
+<h2><span class="lz">Antigravity 加速｜<span class="acc">agy-fast</span>：压延迟、省配额的 MCP 插件</span><span class="le">Antigravity Speedup｜<span class="acc">agy-fast</span>: An MCP Plugin to Cut Latency and Quota</span></h2>
+<p class="hook"><span class="lz">INK-Q/agy-fast（6,243 ★）是给 Google Antigravity 的 MCP 加速插件：压延迟、省 token 配额、减少工具调用轮次，内置 5 个 MCP 工具。</span><span class="le">INK-Q/agy-fast (6,243 stars) is an MCP accelerator plugin for Google Antigravity: lower latency, less token quota, fewer tool-call rounds, with 5 built-in MCP tools.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">单个 npm 包、运行时零依赖；README 自测工具调用轮次 -34%<small>2026-12-21 仍有提交，GitHub API 核实星数与日期，MIT</small></span><span class="le">One npm package, zero runtime dependencies; README self-test shows tool-call rounds down 34%<small>Still pushed Dec 21, 2026; stars and date verified via GitHub API, MIT</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 只对 Antigravity 生效，Claude Code / Cursor 用不上；省配额数字来自作者基准，需自测<small>Antigravity 用户专属</small></span><span class="le">⚠️ Antigravity only — useless in Claude Code or Cursor; quota-saving numbers come from the author’s benchmark, verify yourself<small>For Antigravity users only</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/INK-Q/agy-fast" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/INK-Q/agy-fast" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-24">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-24</span>
+</div>
+<div class="idx">N<b>o.</b>409</div>
+<h2><span class="lz">安全技能库｜<span class="acc">Anthropic-Cybersecurity-Skills</span>：818 条技能映射六套框架</span><span class="le">Security Skill Library｜<span class="acc">Anthropic-Cybersecurity-Skills</span>: 818 Skills Mapped to Six Frameworks</span></h2>
+<p class="hook"><span class="lz">mukul975/Anthropic-Cybersecurity-Skills（38,059 ★）收 818 条结构化网络安全技能，按 34 个安全域分类，并映射到 MITRE ATT&amp;CK、NIST CSF 2.0 等 6 套框架，Apache-2.0。</span><span class="le">mukul975/Anthropic-Cybersecurity-Skills (38,059 stars) packs 818 structured cybersecurity skills across 34 security domains, mapped to six frameworks including MITRE ATT&amp;CK and NIST CSF 2.0, Apache-2.0.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">技能带框架编号，做安全 agent 时可照 ATT&amp;CK 战术检索；这个体量与分类粒度在开源里少见<small>GitHub API 核实星数与日期，Apache-2.0</small></span><span class="le">Skills carry framework IDs, so a security agent can retrieve by ATT&amp;CK tactic; this scale and granularity is rare in open source<small>Stars and date verified via GitHub API, Apache-2.0</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 个人维护，仓库名带 Anthropic 但非 Anthropic 官方项目，别当官方背书；12-10 后无提交，活跃度需盯<small>名字像官方，实际不是</small></span><span class="le">⚠️ Personally maintained — despite the name it is not an Anthropic project, don’t treat it as official backing; no commits since Dec 10, watch activity<small>The name sounds official; it isn’t</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-24">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-24</span>
+</div>
+<div class="idx">N<b>o.</b>408</div>
+<h2><span class="lz">逆向路由包｜<span class="acc">reverse-skill</span>：先判断手法，再分发子技能</span><span class="le">Reverse-Engineering Router｜<span class="acc">reverse-skill</span>: Pick the Technique First, Then Dispatch</span></h2>
+<p class="hook"><span class="lz">zhaoxuya520/reverse-skill（46,737 ★）是中文「逆向技能路由包」：把逆向 / 授权渗透 / 安全研究拆成一条条路由，由对应子技能执行（v1.0.1）。</span><span class="le">zhaoxuya520/reverse-skill (46,737 stars) is a Chinese reverse-engineering skill router: reverse engineering, authorized pentesting and security research split into routes, each run by its own sub-skill (v1.0.1).</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">把「先判断该用哪套手法」写成路由层，避免把逆向提示词堆进主上下文；中文文档，适合安全团队自建 skill 库时参考<small>2026-12-20 仍有提交，GitHub API 核实星数与日期，MIT</small></span><span class="le">“Decide which technique first” becomes a routing layer, keeping reverse-engineering prompts out of the main context; Chinese docs, handy reference for security teams building their own skill library<small>Still pushed Dec 20, 2026; stars and date verified via GitHub API, MIT</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">仅限自有程序与授权测试；路由包不含完整工具链，真实样本仍要自配 IDA / Frida 环境<small>授权范围内用，工具链自备</small></span><span class="le">For your own programs and authorized testing only; the router ships no full toolchain — real samples still need your own IDA / Frida setup<small>Authorized use only; bring your own toolchain</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/zhaoxuya520/reverse-skill" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/zhaoxuya520/reverse-skill" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-24">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-24</span>
+</div>
+<div class="idx">N<b>o.</b>407</div>
+<h2><span class="lz">编辑级图表｜<span class="acc">diagram-design</span>：54 种图型直出单文件 HTML+SVG</span><span class="le">Editorial Diagrams｜<span class="acc">diagram-design</span>: 54 Chart Types as Single-File HTML+SVG</span></h2>
+<p class="hook"><span class="lz">cathrynlavery/diagram-design（83,785 ★）是给编码 agent 的「编辑级图表」技能：把图直接画成自包含的 HTML + SVG，54 种图型，按品牌样式出图。</span><span class="le">cathrynlavery/diagram-design (83,785 stars) is an “editorial diagram” skill for coding agents: charts drawn straight into self-contained HTML + SVG, 54 chart types, styled to your brand.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">不用 Mermaid、不靠截图拼贴，产物是单文件可交付；skills.sh 有安装量徽章<small>2026-12-22 仍有提交，GitHub API 核实星数与日期，MIT</small></span><span class="le">No Mermaid, no screenshot collage — the output is a single deliverable file; install badge on skills.sh<small>Still pushed Dec 22, 2026; stars and date verified via GitHub API, MIT</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">偏信息图 / 架构图设计，数据管道类任务用不上；品牌配色要自己给，默认样式偏杂志风<small>出图前先备好品牌配色</small></span><span class="le">Built for infographics and architecture diagrams, not data pipelines; bring your own brand colours — the default look leans magazine-style<small>Prepare brand colours before generating</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/cathrynlavery/diagram-design" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/cathrynlavery/diagram-design" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
 <article class="dcard" data-cls="a" data-date="2026-12-23">
 <div class="card-scroll">
 <div class="card-top">
