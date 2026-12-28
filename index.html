@@ -398,7 +398,7 @@
         <span class="zen">AI Toolbox</span>
       </button>
       <button class="ztile" data-zone="ai" aria-pressed="false">
-        <span class="zcount"><span class="lz">346 则</span><span class="le">346 items</span></span>
+        <span class="zcount"><span class="lz">352 则</span><span class="le">352 items</span></span>
         <span class="zname"><span class="lz">🤖 AI 资讯</span><span class="le">🤖 AI News</span></span>
         <span class="zen">AI News</span>
       </button>
@@ -2390,11 +2390,119 @@
         <p class="zone-sub"><span class="lz">模型发布同行业新动向——纯资讯，睇完就算跟上。</span><span class="le">New models and industry moves — pure intel; read it and you are up to speed.</span></p>
       </div>
       <div class="deckbar">
-        <span class="counter"><span class="lz">第 </span><span class="le">Card </span><b class="cur">1</b><span class="lz"> 则 / 共 </span><span class="le"> of </span><span class="total">347</span><span class="lz"> 则</span></span>
+        <span class="counter"><span class="lz">第 </span><span class="le">Card </span><b class="cur">1</b><span class="lz"> 则 / 共 </span><span class="le"> of </span><span class="total">353</span><span class="lz"> 则</span></span>
         <span class="dots"></span>
       </div>
       <div class="deck">
         <!-- CARDS(ai): 新卡加喺第一张位置并写 data-date，占位卡之后可以抽走 -->
+<article class="dcard" data-cls="b" data-date="2026-12-29">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-29</span>
+</div>
+<div class="idx">N<b>o.</b>454</div>
+<h2><span class="lz">上下文系统｜<span class="acc">mirabase</span>：文件与记忆压成带引用的任务包</span><span class="le">Context System｜<span class="acc">mirabase</span>: Files and Memory Compiled Into a Cited Task Pack</span></h2>
+<p class="hook"><span class="lz">mirabase/mirabase（1,961 ★）是开源上下文系统（Apache-2.0）：Context Compiler 把版本化文件、可检索知识与长期记忆压成一份带引用、按 token 预算的任务上下文包，引擎在 /mcp 直接提供 Streamable HTTP MCP server。</span><span class="le">mirabase/mirabase (1,961 stars) is an open-source context system (Apache-2.0): its Context Compiler packs versioned files, searchable knowledge and long-term memory into one cited, token-budgeted task context pack, with a Streamable HTTP MCP server at /mcp.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">tools/list 按 key 能力裁剪；可自托管，也有云版与 REST / TS / Python / Go SDK；官方基准称 LoCoMo 1,540 题上输入 token 少 82%、保留 96% 全上下文准确率<small>2026-12-28 仍有提交，GitHub API 核实星数与日期</small></span><span class="le">tools/list is trimmed per key capability; self-hostable with a cloud version and REST / TS / Python / Go SDKs; official benchmarks claim 82% fewer input tokens at 96% of full-context accuracy on 1,540 LoCoMo questions<small>Still pushed Dec 28, 2026; stars and date verified via GitHub API</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 基准是官方自测的非对抗样本；Streamable HTTP 上线要自己管鉴权，别把端点裸挂公网<small>基准系官方自测，端点要管鉴权</small></span><span class="le">⚠️ Benchmarks are official self-tests on non-adversarial samples; you manage auth for the Streamable HTTP endpoint — never expose it bare on the public internet<small>Benchmarks self-tested; secure the endpoint</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/mirabase/mirabase" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/mirabase/mirabase" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-29">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-29</span>
+</div>
+<div class="idx">N<b>o.</b>453</div>
+<h2><span class="lz">Kubernetes MCP｜<span class="acc">mcp-server-kubernetes</span>：kubectl 封成 agent 的手</span><span class="le">Kubernetes MCP｜<span class="acc">mcp-server-kubernetes</span>: kubectl Wrapped as the Agent’s Hands</span></h2>
+<p class="hook"><span class="lz">Flux159/mcp-server-kubernetes（1,622 ★）把 kubectl 封成 MCP：列 pod、看日志、describe、exec 都能让 agent 直接调。</span><span class="le">Flux159/mcp-server-kubernetes (1,622 stars) wraps kubectl as MCP: list pods, read logs, describe and exec, all directly callable by the agent.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">k8s 排障里最实用的一层「手」，比让 agent 现拼 shell 命令稳，也不多吃上下文；MIT<small>2026-12-24 仍有提交，GitHub API 核实星数与日期</small></span><span class="le">The most practical pair of hands for k8s debugging — steadier than letting the agent improvise shell commands, and light on context; MIT<small>Still pushed Dec 24, 2026; stars and date verified via GitHub API</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 需自备 kubeconfig，权限即风险面：建议只挂只读 context，别给默认管理员，exec 类工具尤其要收窄<small>只挂只读 context，别给管理员</small></span><span class="le">⚠️ Bring your own kubeconfig — its permissions are the risk surface: attach a read-only context, never the default admin, and narrow exec-style tools especially<small>Read-only context only, no admin</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/Flux159/mcp-server-kubernetes" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/Flux159/mcp-server-kubernetes" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-29">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-29</span>
+</div>
+<div class="idx">N<b>o.</b>452</div>
+<h2><span class="lz">Blender MCP｜<span class="acc">rust-blender-mcp</span>：Rust 重写，作者自测快 20–30 倍</span><span class="le">Blender MCP｜<span class="acc">rust-blender-mcp</span>: Rust Rewrite, Author-Tested 20–30× Faster</span></h2>
+<p class="hook"><span class="lz">EL4CTEO/rust-blender-mcp（1,814 ★）是 Blender 的 Rust 版 MCP server：建模、材质、渲染操作封装成工具，作者自测工具调用比 Python 实现快 20–30 倍。</span><span class="le">EL4CTEO/rust-blender-mcp (1,814 stars) is a Rust MCP server for Blender: modelling, materials and rendering wrapped as tools, with author-tested tool calls 20–30× faster than the Python implementation.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">单 crate 分发、装好即用，Apache-2.0；与已收录的 ahujasid/mcp-for-blender 是同一需求的两条实现路子<small>2026-12-23 仍有提交，GitHub API 核实星数与日期</small></span><span class="le">Single-crate distribution, ready on install, Apache-2.0; a second implementation path for the same need as the already-listed ahujasid/mcp-for-blender<small>Still pushed Dec 23, 2026; stars and date verified via GitHub API</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 20–30 倍是作者自测数字、未见独立复现；接 Blender 前先在测试场景跑一遍建模与渲染工具，确认版本兼容<small>加速数字系作者自测，先在测试场景验</small></span><span class="le">⚠️ The 20–30× figure is author-tested with no independent reproduction; run modelling and render tools in a test scene first to confirm version compatibility<small>Speedup is author-tested; verify in a test scene</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/EL4CTEO/rust-blender-mcp" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/EL4CTEO/rust-blender-mcp" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-29">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-29</span>
+</div>
+<div class="idx">N<b>o.</b>451</div>
+<h2><span class="lz">火柴人动画 Skill｜<span class="acc">stickman-video-director</span>：一句话脚本出成片</span><span class="le">Stickman Video Skill｜<span class="acc">stickman-video-director</span>: One-Line Script to Finished Video</span></h2>
+<p class="hook"><span class="lz">doorlessai/stickman-video-director（15,204 ★）把一句话脚本变成火柴人动画成片的 Agent Skill：脚本、配音、字幕、音效一次出，为「无露脸频道」批量产片设计。</span><span class="le">doorlessai/stickman-video-director (15,204 stars) is an agent skill turning a one-line script into a finished stickman animation: script, voiceover, captions and SFX in one pass, built for faceless-channel batch production.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">MIT；内置 20 种画风模板（黑白经典、极简线稿、现代波普、复古电视、生存惊悚等）；流程是「一条消息 → 确认脚本与预览 → 出片」，Claude Code / Codex 等 agent 可装<small>2026-12-28 仍有提交，GitHub API 核实星数与日期</small></span><span class="le">MIT; 20 built-in style templates (classic B&W, minimal line art, modern pop, retro TV, survival horror and more); flow is one message → confirm script and preview → render, installable in Claude Code, Codex and other agents<small>Still pushed Dec 28, 2026; stars and date verified via GitHub API</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ README 定位是批量做无露脸短视频，中文选题要先自测配音与字幕；风格模板是固定的 20 套，换风格要等作者更新或自己改技能文件<small>中文配音字幕先自测，画风固定 20 套</small></span><span class="le">⚠️ Positioned for batch faceless shorts — test Chinese voiceover and captions yourself first; the 20 styles are fixed, new looks mean waiting for updates or editing the skill files<small>Test Chinese VO/captions; 20 fixed styles</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/doorlessai/stickman-video-director" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/doorlessai/stickman-video-director" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-29">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-29</span>
+</div>
+<div class="idx">N<b>o.</b>450</div>
+<h2><span class="lz">文档转 Skill｜<span class="acc">Skill_Seekers</span>：文档站、仓库、PDF 编译成技能</span><span class="le">Docs to Skills｜<span class="acc">Skill_Seekers</span>: Compile Doc Sites, Repos and PDFs Into Skills</span></h2>
+<p class="hook"><span class="lz">yusufkaraaslan/Skill_Seekers（15,575 ★）把文档站、GitHub 仓库、PDF 编译成可复用 skill：产出 SKILL.md 主文件加指向示例与 API 细节的引用，pip install 可起本地 Web UI。</span><span class="le">yusufkaraaslan/Skill_Seekers (15,575 stars) compiles documentation sites, GitHub repos and PDFs into reusable skills: a SKILL.md plus references to examples and API details, with a local Web UI via pip install.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">抓取 → 结构化 → 生成一条链，适合把内部文档或第三方 SDK 变成随取随用的技能；已上 PyPI，带 CI 测试与多语言 README，MIT<small>2026-12-16 仍有提交，GitHub API 核实星数与日期</small></span><span class="le">Scrape → structure → generate in one chain — turn internal docs or third-party SDKs into on-tap skills; on PyPI with CI tests and multilingual READMEs, MIT<small>Still pushed Dec 16, 2026; stars and date verified via GitHub API</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 生成质量吃源站结构，大站要限制抓取范围；扫描版 PDF 仍要先 OCR 再喂<small>大站限抓取范围，扫描 PDF 先 OCR</small></span><span class="le">⚠️ Output quality depends on source structure — cap the crawl scope on big sites; scanned PDFs still need OCR first<small>Cap crawl scope; OCR scanned PDFs first</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/yusufkaraaslan/Skill_Seekers" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/yusufkaraaslan/Skill_Seekers" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
+<article class="dcard" data-cls="b" data-date="2026-12-29">
+<div class="card-scroll">
+<div class="card-top">
+<span class="badge ok"><span class="lz">✅ 已核实</span><span class="le">✅ Verified</span></span>
+<span class="cls"><span class="lz">🔗 乙类 · 工具资源</span><span class="le">🔗 Tools &amp; Resources</span></span>
+<span class="src">GitHub · 2026-12-29</span>
+</div>
+<div class="idx">N<b>o.</b>449</div>
+<h2><span class="lz">Claude Code 状态栏｜<span class="acc">claude-hud</span>：上下文与子代理常驻输入框下方</span><span class="le">Claude Code Status Line｜<span class="acc">claude-hud</span>: Context and Subagents Pinned Under the Prompt</span></h2>
+<p class="hook"><span class="lz">jarrodwatts/claude-hud（29,455 ★）是 Claude Code 状态栏插件：把上下文占用、速率限制、正在跑的工具与子代理、todo 进度常驻显示在输入框下方，不必反复敲命令去查。</span><span class="le">jarrodwatts/claude-hud (29,455 stars) is a Claude Code status-line plugin: context usage, rate limits, running tools and subagents, and todo progress stay pinned under the prompt — no repeated commands to check.</span></p>
+<dl class="facts">
+<div class="fact"><dt><span class="lz">亮点</span><span class="le">Highlight</span></dt><dd><span class="lz">三条命令装完（marketplace add、install、reload-plugins），/hud 会自检环境并帮你把 status line 指向 HUD；仓库带中文 README，MIT<small>2026-12-17 仍有提交，GitHub API 核实星数与日期</small></span><span class="le">Three commands to install (marketplace add, install, reload-plugins); /hud self-checks the environment and points the status line at the HUD; Chinese README included, MIT<small>Still pushed Dec 17, 2026; stars and date verified via GitHub API</small></span></dd></div>
+<div class="fact"><dt><span class="lz">注意</span><span class="le">Note</span></dt><dd><span class="lz">⚠️ 要求 Node.js 22.18+；第三方插件默认不自动更新，要到 /plugin → Marketplaces 手动 Enable auto-update，否则看到的是旧数据<small>要 Node 22.18+，自动更新要手动开</small></span><span class="le">⚠️ Requires Node.js 22.18+; third-party plugins do not auto-update by default — enable auto-update under /plugin → Marketplaces or you will see stale data<small>Needs Node 22.18+; enable auto-update manually</small></span></dd></div>
+</dl>
+</div>
+<a class="cta" href="https://github.com/jarrodwatts/claude-hud" rel="noopener"><span class="lz">去 GitHub 看 →</span><span class="le">View on GitHub →</span></a>
+<p class="origin"><span class="lz">一手来源：</span><span class="le">First-hand source: </span><a href="https://github.com/jarrodwatts/claude-hud" rel="noopener"><span class="lz">GitHub 仓库页</span><span class="le">GitHub repo page</span></a></p>
+</article>
 <article class="dcard" data-cls="b" data-date="2026-12-28">
 <div class="card-scroll">
 <div class="card-top">
